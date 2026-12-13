@@ -62,7 +62,3 @@ ClickRun/
 - `SetWindowsHookEx(WH_MOUSE_LL / WH_KEYBOARD_LL)`：全局低级钩子监听组合键与热键
 - `std::atomic` + 工作线程：无锁状态同步，点击逻辑在独立线程中运行
 - `std::mt19937` + 均匀分布：生成随机点击延迟
-
-## 许可
-
-未指定许可证。
